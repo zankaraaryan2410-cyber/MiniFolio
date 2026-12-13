@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body
+        {
+            background-color: #ede9fe;
+            font-family: Arial, Helvetica, sans-serif;
+            padding:40px;
+        }
+        #container 
+        {
+            background-color: #f5f3ff;
+            max-width: 600px;
+            margin:auto;
+            padding:40px;
+            border-radius: 14px;
+        }
+
+        h1,#about,#actions,#skills,#hidden
+        {
+            text-align: center;
+        }
+
+        b,.skill
+        {
+            color: #6d28d9;
+        }
+        .skill
+        {
+            display: inline-block;
+            background-color: white;
+            font-weight: bold;
+            padding: 9px 14px;
+            border-radius: 20px;
+            margin: 5px;
+        }
+
+        button
+        {
+            background-color: #6d28d9;
+            color: white;
+            font-weight: bold;
+            padding: 12px 10px;
+            border-radius: 8px;
+            border: 0;
+            margin: 20px 5px;
+        }
+
+        button:hover
+        {
+            background-color: #000000;
+            transform:translateY(-5px);
+        }
+
+        #hidden
+        {
+            background-color: white;
+            border-radius: 8px;
+            padding: 14px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1> Aaryan Zankar </h1>
+        <p id="about"> Hi , I am learning <b>MERN Stack</b> Devolopment</p>
+        <div id="skills">
+            <p class="skill"> HTML</p>
+            <p class="skill"> CSS </p>
+            <p class="skill"> JavaScript</p>
+
+        </div>
+        <div id="actions">
+            <button onclick="showAbout()"> About me </button>
+            <button onclick="showCert()"> Certificate</button>
+            <button onclick="showContact()"> Contact me </button>
+            <button onclick="showProject()"> My Projects </button>
+        </div>
+
+         <div id="hidden">
+        </div>
+    </div>
+
+    <script>
+
+        let box=document.getElementById("hidden");
+        function showAbout()
+        {
+            box.style.display="block"
+            box.innerText="I am a Computer Engineering Student"
+        }
+
+        function showContact()
+        {
+            box.style.display="block"
+            box.innerText="zankaraaryan2410@gmail.com"
+        }
+        function showCert()
+        {
+            box.style.display="block"
+            box.innerText=" Java Full Stack Devoloper "
+        }
+        function showProject()
+        {
+            box.style.display="block"
+            box.innerText="Virtual Bank Management System"
+        }
+    </script>
+</body>
+</html>
